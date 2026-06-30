@@ -1,0 +1,92 @@
+% =====================================================================
+% Referensi untuk DL Post-Filter (Stage 3) — alur DSP -> ABC -> DL
+%
+% CATATAN PENTING: "MagRefineNet" adalah arsitektur KUSTOM proyek ini,
+% BUKAN model dari paper. Jangan disitir sebagai karya orang lain.
+% Sitir TEKNIK yang melandasinya (entri di bawah), bukan namanya.
+%
+% Verifikasi nomor halaman/volume sebelum submit (detail bisa berubah
+% antar versi venue).
+% =====================================================================
+
+% --- Hybrid DSP + GRU (paling relevan: pola yang sama dgn proyek ini) ---
+@inproceedings{valin2018rnnoise,
+  author    = {Valin, Jean-Marc},
+  title     = {A Hybrid {DSP}/Deep Learning Approach to Real-Time Full-Band Speech Enhancement},
+  booktitle = {Proc. IEEE 20th International Workshop on Multimedia Signal Processing (MMSP)},
+  year      = {2018},
+  note      = {arXiv:1709.08243; implementasi: RNNoise, https://github.com/xiph/rnnoise},
+}
+
+% --- T-F masking / mask-based speech separation (overview metode) ---
+@article{wang2018overview,
+  author  = {Wang, DeLiang and Chen, Jitong},
+  title   = {Supervised Speech Separation Based on Deep Learning: An Overview},
+  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},
+  volume  = {26},
+  number  = {10},
+  pages   = {1702--1726},
+  year    = {2018},
+}
+
+% --- Pemilihan target mask (kenapa ratio mask) ---
+@article{wang2014targets,
+  author  = {Wang, Yuxuan and Narayanan, Arun and Wang, DeLiang},
+  title   = {On Training Targets for Supervised Speech Separation},
+  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},
+  volume  = {22},
+  number  = {12},
+  pages   = {1849--1858},
+  year    = {2014},
+}
+
+% --- RNN/LSTM untuk speech enhancement ---
+@inproceedings{weninger2015lstm,
+  author    = {Weninger, Felix and Erdogan, Hakan and Watanabe, Shinji and
+               Vincent, Emmanuel and Le Roux, Jonathan and Hershey, John R. and Schuller, Bj{\"o}rn},
+  title     = {Speech Enhancement with {LSTM} Recurrent Neural Networks and its
+               Application to Noise-Robust {ASR}},
+  booktitle = {Latent Variable Analysis and Signal Separation (LVA/ICA)},
+  year      = {2015},
+}
+
+% --- GRU (unit dasar yang dipakai MagRefineNet) ---
+@inproceedings{cho2014gru,
+  author    = {Cho, Kyunghyun and van Merri{\"e}nboer, Bart and Gulcehre, Caglar and
+               Bahdanau, Dzmitry and Bougares, Fethi and Schwenk, Holger and Bengio, Yoshua},
+  title     = {Learning Phrase Representations using {RNN} Encoder--Decoder for
+               Statistical Machine Translation},
+  booktitle = {Proc. Conference on Empirical Methods in Natural Language Processing (EMNLP)},
+  year      = {2014},
+  note      = {arXiv:1406.1078},
+}
+
+% =====================================================================
+% Dataset
+% =====================================================================
+
+% --- VoiceBank-DEMAND (Valentini) — dataset training ---
+@inproceedings{valentini2016vbd,
+  author    = {Valentini-Botinhao, Cassia and Wang, Xin and Takaki, Shinji and Yamagishi, Junichi},
+  title     = {Investigating {RNN}-based Speech Enhancement Methods for Noise-Robust Text-to-Speech},
+  booktitle = {Proc. 9th ISCA Speech Synthesis Workshop (SSW)},
+  pages     = {146--152},
+  year      = {2016},
+}
+
+% --- DEMAND noise database (sumber noise di VBD) ---
+@inproceedings{thiemann2013demand,
+  author    = {Thiemann, Joachim and Ito, Nobutaka and Vincent, Emmanuel},
+  title     = {The Diverse Environments Multi-channel Acoustic Noise Database ({DEMAND}):
+               A Database of Multichannel Environmental Noise Recordings},
+  booktitle = {Proc. Meetings on Acoustics (ICA)},
+  year      = {2013},
+}
+
+% --- VCTK corpus (sumber speech bersih di VBD) ---
+@misc{veaux2017vctk,
+  author = {Veaux, Christophe and Yamagishi, Junichi and MacDonald, Kirsten},
+  title  = {{CSTR} {VCTK} Corpus: English Multi-speaker Corpus for {CSTR} Voice Cloning Toolkit},
+  year   = {2017},
+  note   = {University of Edinburgh, The Centre for Speech Technology Research (CSTR)},
+}

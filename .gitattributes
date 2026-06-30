@@ -1,0 +1,16 @@
+# Normalisasi line-ending: teks jadi LF di repo
+* text=auto eol=lf
+
+# Notebook & dokumen
+*.ipynb text eol=lf
+*.md   text eol=lf
+*.py   text eol=lf
+
+# File biner (jangan diutak-atik git)
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.pt   binary
+*.zip  binary
+*.npz  binary
+*.wav  binary

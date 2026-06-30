@@ -1,0 +1,56 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Virtual Environment ──────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Claude / agent lokal ─────────────────────────────────────────────────────
+.claude/
+
+# ── Notebook checkpoints ─────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+
+# ── Output runtime: rekaman audio & CSV (BESAR, jangan push) ─────────────────
+# (komentar HARUS di baris sendiri — git tak mendukung komentar inline)
+results/recordings/
+results/**/*.csv
+*.wav
+
+# ── Arsip zip (BESAR: tahap2.zip 91M dll) ────────────────────────────────────
+*.zip
+
+# ── Bobot DL (binary) ────────────────────────────────────────────────────────
+# Default abaikan semua .pt, KECUALI model terlatih kecil agar repo bisa dicoba dgn DL
+models/*.pt
+!models/dl_postfilter.pt
+!models/dl_postfilter_tahap1.pt
+checkpoint.pt
+
+# ── Fitur ABC (regenerable, sangat besar) ────────────────────────────────────
+*.npz
+abc_features/
+
+# diagrams/*.jpeg, diagrams/*.png, docs/*.png IKUT di-push (aset dokumentasi).
